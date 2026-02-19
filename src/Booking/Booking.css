@@ -1,0 +1,83 @@
+.booking{
+height: 100vh; 
+width: 100%;
+background: url("../assets/event1.jpg") no-repeat center center;
+background-size: cover;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.booking-container {
+  background: #fff;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  margin-top: 10%;
+}
+
+.booking-container h1{
+    text-align: center;
+    margin-bottom:15%;
+}
+
+.date-section {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.guests-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.counter span {
+  flex: 1;
+}
+
+.counter button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 4px;
+}
+
+.child-age select {
+  margin-left: 10px;
+  padding: 5px;
+}
+
+.apply-btn {
+  width: 100%;
+  background: #0071c2;
+  color: white;
+  border: none;
+  padding: 12px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.apply-btn:hover {
+  background: #005fa3;
+}
+
+.countnumber{
+    display: flex;
+    justify-content: center;
+}

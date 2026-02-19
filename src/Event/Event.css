@@ -1,0 +1,56 @@
+.eventHome {
+    /* height: 100vh;
+    width: 100vw; */
+    background-image: url('../assets/event.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    animation: fadeIn 3s;
+}
+
+.eventHome h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+}
+
+.eventHome-content {
+    color: white;
+    /* font-size: larger; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 250px;
+    animation: fadeIn 3s;
+}
+
+/* ----------------------------------------------------------------------------------------- */
+
+.event-content{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    gap: 20px;
+    padding: 50px;
+    margin-top: 60px;
+}
+
+.event-cards{
+    width: 350px;
+    height: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    /* border: 1px solid black; */
+    padding: 2px;   
+}
+
+.event-cards h3{
+    padding-top: 30px;
+}
+
+.event-cards img{
+    width: 345px;
+    height: 200px;
+    border-radius: 10px 10px 0px 0px;
+}

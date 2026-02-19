@@ -1,0 +1,113 @@
+.aboutHome{
+    background-image: url('../assets/event.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    animation: fadeIn 3s;
+}
+
+.aboutHome h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 60px;
+}
+
+.about-content{
+    width: 100%;
+    height: 90vh;
+}
+
+.aboutContent-video{
+    margin-top: 100px;
+}
+
+/* .aboutContent-image{
+    width: 250px;
+    height: 180px;
+    border: 1px solid black;
+    padding: 10px;
+} */
+
+ .aboutContent-image img{
+    width: 250px;
+    height: 180px;
+    position: relative;
+    left: 420px;
+    top: -80px;
+    /* border: 1px solid black; */
+    /* padding: 10px; */
+    box-shadow: 20px 20px 20px 20px white;
+    border: 0px solid white;
+    box-shadow: inset;
+}
+
+.about-titles h1{
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.about-titles h1:after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 2px;
+  background: black;
+  margin: 10px auto;
+}
+
+.about-titles{
+    width: 1300px;
+    padding-left: 800px;
+    margin-top: -450px;
+}
+
+/* ------------------------------------------------Hotel Staff--------------------------------------------------- */
+
+.hotel-staff-details{
+    height: 1300px;
+}
+
+.hotel-staff-details h1{
+    text-align: center;
+    padding-bottom: 30px;
+}
+
+.hotel-staff-details h1:after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 2px;
+  background: black;
+  margin: 10px auto;
+}
+
+.hotel-staff{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    padding: 50px;
+    /* column-gap: 40px;  */
+    row-gap: 70px;  
+}
+
+.staff-details{
+    width: 300px;
+    height: 480px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+}
+
+.staff-details img{
+    width: 300px;
+    height: 300px;
+    padding-bottom: 20px;
+}
+
+
+.read-more{
+    color: red;
+    cursor: pointer;
+}
